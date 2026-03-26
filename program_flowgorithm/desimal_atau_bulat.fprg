@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="desimal_atau_bulat"/>
+        <attribute name="authors" value="isaalbanna"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-23 07.10.21 PM"/>
+        <attribute name="created" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yMzswNi4xMy4yMyBQTTszMzg2"/>
+        <attribute name="edited" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yMzswNy4xMC4yMSBQTTs0OzM0OTM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nilai" type="Real" array="False" size=""/>
+            <declare name="sisaBagi" type="Real" array="False" size=""/>
+            <output expression="&quot;masukkan bilangan bulat atau desimal&quot;" newline="True"/>
+            <input variable="nilai"/>
+            <assign variable="sisaBagi" expression="nilai%1"/>
+            <output expression="&quot;luaran sisa bagi= &quot;&amp;sisaBagi" newline="True"/>
+            <if expression="sisaBagi==0">
+                <then>
+                    <output expression="&quot;bilangan bulat&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;bilangan Desimal&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

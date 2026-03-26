@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bilangan_prima"/>
+        <attribute name="authors" value="isaalbanna"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-23 07.19.16 PM"/>
+        <attribute name="created" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yMzsxMi4wMi4yOCBQTTszMzg2"/>
+        <attribute name="edited" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yMzswNy4xOS4xNiBQTTs0OzM1MDY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nilai, counter, deteksifaktor" type="Integer" array="False" size=""/>
+            <assign variable="deteksifaktor" expression="0"/>
+            <output expression="&quot;masukkan nilai bilangan bulat&quot;" newline="True"/>
+            <input variable="nilai"/>
+            <if expression="nilai&gt;=2">
+                <then>
+                    <for variable="counter" start="nilai" end="2" direction="dec" step="1">
+                        <if expression="(nilai%counter)==0">
+                            <then>
+                                <assign variable="deteksifaktor" expression="deteksifaktor+1"/>
+                            </then>
+                            <else/>
+                        </if>
+                    </for>
+                    <if expression="deteksifaktor&gt;1">
+                        <then>
+                            <output expression="nilai&amp;&quot; adalah BUKAN Bilangan Prima&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="nilai&amp;&quot; adalah bilangan PRIMA&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="nilai&amp;&quot; adalah BUKAN Bilangan Prima&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

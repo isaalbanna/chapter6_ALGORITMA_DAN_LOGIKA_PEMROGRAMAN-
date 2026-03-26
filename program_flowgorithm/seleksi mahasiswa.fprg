@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="seleksi mahasiswa"/>
+        <attribute name="authors" value="isaalbanna"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-26 08.56.35 PM"/>
+        <attribute name="created" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yNjswOC40NS41MCBQTTszMzk2"/>
+        <attribute name="edited" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yNjswOC41Ni4zNSBQTTsyOzM1MTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nilai" type="Integer" array="False" size=""/>
+            <assign variable="nilai" expression="95"/>
+            <if expression="nilai&gt;=80">
+                <then>
+                    <output expression="&quot;Selamat anda menjadi mahasiswa&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;maaf anda belum beruntung&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

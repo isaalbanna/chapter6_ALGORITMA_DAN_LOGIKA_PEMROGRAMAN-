@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="luas_persegi_panjang"/>
+        <attribute name="authors" value="isaalbanna"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-23 10.01.15 AM"/>
+        <attribute name="created" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yMzswOC4yOS40OCBBTTszMzg3"/>
+        <attribute name="edited" value="aXNhYWxiYW5uYTtMQVBUT1AtN0pGSVRJUFE7MjAyNi0wMy0yMzsxMC4wMS4xNSBBTTsxOzM0NzI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="p" type="Integer" array="False" size=""/>
+            <declare name="l" type="Integer" array="False" size=""/>
+            <declare name="luas" type="Integer" array="False" size=""/>
+            <assign variable="p" expression="5"/>
+            <assign variable="l" expression="6"/>
+            <assign variable="luas" expression="p*l"/>
+            <output expression="&quot;luas=&quot;&amp;luas" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
